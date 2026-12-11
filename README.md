@@ -1,8 +1,8 @@
 # Restart Required Popup
 
 [![make.fun bounty](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
-[![rank](https://make.fun/badge/hungndp/restart-required-popup/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
-[![reward](https://make.fun/badge/hungndp/restart-required-popup/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/hungndp/restart-required-popup/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/hungndp/restart-required-popup/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
 Entry for the make.fun bounty
 [Restart Required to Update: The Honest One-Line Popup](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7):
