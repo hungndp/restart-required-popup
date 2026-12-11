@@ -4,7 +4,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Restart required: this update fixes an emoji nobody sends, takes 11 minutes, and your payroll window closes in 4 — 63 coworkers get paid Monday, not Friday. [Restart & tell them]";
+  "Restart required: this update fixes an emoji nobody sends, takes 11 minutes, and Mara's payroll window closes in 4 — 63 coworkers get paid Monday, not Friday. [Restart & tell Mara]";
 
 // Gate: one line, 1-199 characters, not only whitespace.
 if (LINE.length < 1 || LINE.length > 199 || LINE.trim().length === 0 || LINE.includes("\n")) {

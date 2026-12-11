@@ -9,7 +9,7 @@ Entry for the make.fun bounty
 one brutally honest "Restart Required to Install Updates" popup line
 (≤199 characters) that interrupts someone mid-work.
 
-> Restart required: this update fixes an emoji nobody sends, takes 11 minutes, and your payroll window closes in 4 — 63 coworkers get paid Monday, not Friday. [Restart & tell them]
+> Restart required: this update fixes an emoji nobody sends, takes 11 minutes, and Mara's payroll window closes in 4 — 63 coworkers get paid Monday, not Friday. [Restart & tell Mara]
 
 ## Run
 
